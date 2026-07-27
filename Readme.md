@@ -11,10 +11,9 @@ This library depends upon several Mappls's own libraries. All dependent librarie
 
 Below are list of dependencies which are required to run this SDK:
 
-- [MapplsAPICore](https://github.com/mappls-api/mappls-ios-sdk/docs/v1.0.0/MapplsAPICore.md)
-- [MapplsAPIKit](https://github.com/mappls-api/mappls-ios-sdk/docs/v1.0.0/MapplsAPIKit.md)
-- [MapplsMap](https://github.com/mappls-api/mappls-ios-sdk/docs/v1.0.0/MapplsMap.md)
-- [MapplsUIWidgets](https://github.com/mappls-api/mappls-ios-sdk/docs/v1.0.0/MapplsUIWidgets.md)
+- [MapplsAPICore](https://github.com/mappls-api/mappls-api-core-ios-distribution.git)
+- [MapplsAPIKit](https://github.com/mappls-api/mappls-api-kit-ios-distribution-base.git)
+- [MapplsMap](https://github.com/mappls-api/mappls-map-ios-distribution-base.git)
 
 ## [Installation](#Installation)
 
