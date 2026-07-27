@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "MapplsUIWidgets",
-            url: "https://mmi-api-team.s3.amazonaws.com/mappls-sdk-ios/mappls-uiwidget/MapplsUIWidgets.xcframework-2.0.0.zip",
-            checksum: "e196fda393160a5b6a3653089d445f3c5532f729480c3abacc82ad5fef02da09"
+            url: "https://mmi-api-team.s3.amazonaws.com/mappls-sdk-ios/mappls-uiwidget/MapplsUIWidgets.xcframework-2.0.1.zip",
+            checksum: "727134b347f1a95d7109ddc5618c4b7248f67f6c3e94daeccce562c839c03605"
         )
     ]
 )

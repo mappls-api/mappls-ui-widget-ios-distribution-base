@@ -5,26 +5,30 @@
 ## [Introduction](#Introduction)
 The MapplsUIWidgets SDK for iOS allows you can build rich apps by quickly implement reday made UI components. Currently this SDK have a widget for Searching a place using [AutoSuggest API](https://about.mappls.com/api/advanced-maps/doc/autosuggest-api).
 
+### [Dependencies](#Dependencies)
+
+This library depends upon several Mappls's own libraries. All dependent libraries will be automatically installed using CocoaPods.
+
+Below are list of dependencies which are required to run this SDK:
+
+- [MapplsAPICore](https://github.com/mappls-api/mappls-ios-sdk/docs/v1.0.0/MapplsAPICore.md)
+- [MapplsAPIKit](https://github.com/mappls-api/mappls-ios-sdk/docs/v1.0.0/MapplsAPIKit.md)
+- [MapplsMap](https://github.com/mappls-api/mappls-ios-sdk/docs/v1.0.0/MapplsMap.md)
+- [MapplsUIWidgets](https://github.com/mappls-api/mappls-ios-sdk/docs/v1.0.0/MapplsUIWidgets.md)
+
 ## [Installation](#Installation)
 
 To add a package dependency to your Xcode project, select File > Swift Packages > Add Package Dependency and enter its repository URL. See [Adding Package Dependencies to Your App](https://developer.apple.com/documentation/xcode/adding-package-dependencies-to-your-app).
 
 ### [Dependencies](#Dependencies)
 
-This library requires the following dependencies: 
-
-- [MapplsAPICore](https://github.com/mappls-api/mappls-api-core-ios-distribution-base.git)  
-- [MapplsAPIKit](https://github.com/mappls-api/mappls-api-kit-ios-distribution-base.git)  
-- [MapplsLMS](https://github.com/mappls-api/mappls-lms-ios-distribution-base.git)  
-- [MapplsMap](https://github.com/mappls-api/mappls-map-ios-distribution-base.git)  
-
-Please ensure these packages are added to your project.
-
+This library depends upon `MapplsAPICore`, `MapplsAPIKit`, `MapplsMap`. All dependent libraries will be automatically.
 
 ### [Version History](#Version-History)
 
 | Version | Dated | Description |
 | :---- | :---- | :---- |
+| `2.0.1`| 01 Apr 2026 | - A delegate method has been added to set request options for auto-suggest. <br> - The `zoom` and `hyperLocal` parameters have been removed. |
 | `2.0.0`| 06 Jun 2025 | - Updated minimum iOS deployment target to 13.0 <br> - Authentication and authorization mechanisms have been revised. |
 | --- | --- | --- |
 | `1.0.11` | 15 May, 2025 | - Improved place name and address format is place picker view. |
@@ -121,6 +125,14 @@ extension ViewController: MapplsAutocompleteViewControllerDelegate {
 
   func didAutocomplete(viewController: MapplsAutocompleteViewController, withSuggestion suggestion: MapplsSearchPrediction) {
             
+  }
+  
+  func didRequestForAutoSearchOptions(options: MapplsAutoSearchAtlasOptions) -> MapplsAutoSearchAtlasOptions {
+      return options
+  }
+  
+  func didRequestForTextSearchOptions(options: MapplsTextSearchAtlasOptions) -> MapplsTextSearchAtlasOptions {
+      return options
   }
 
   func didFailAutocomplete(viewController: MapplsAutocompleteViewController, withError error: NSError) {
